@@ -1,2 +1,2 @@
-  # Advanced Learning Management System Designed by Akpali Francis
+  # Advanced Learning Management System
 
