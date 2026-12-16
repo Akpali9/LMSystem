@@ -1,2 +1,1 @@
   # Advanced Learning Management System
-
